@@ -1,7 +1,7 @@
-Password Policy
+# Password Policy
 Version: 1.0
 
-Purpose
+## Purpose
 The purpose of this policy is to establish requirements for the creation, protection, and management of authentication credentials used to access organizational systems and information assets.
 
 This policy applies to:
@@ -9,8 +9,7 @@ This policy applies to:
 -Contractors
 -Vendors with authorized system access
 
-Scope
-
+## Scope
 Policy Requirements
 Password Creation
 Passwords shall:
@@ -21,7 +20,7 @@ Not contain easily guessed or basic identifiable information
 Not be based on common or compromised passwords
 
 
-Password Protection
+## Password Protection
 Users shall:
 
 Keep passwords confidential
@@ -30,7 +29,7 @@ Not store passwords in unapproved locations, physically or digitally
 Use approved password management solutions when available
 
 
-Multi-Factor Authentication
+## Multi-Factor Authentication
 MFA shall be required for:
 
 -Privileged accounts
@@ -40,18 +39,18 @@ MFA shall be required for:
 MFA shall be required every 9 hours.
 
 
-Compromised Credentials
+## Compromised Credentials
 Suspected credential compromise shall be reported immediately.
 Affected credentials shall be reset as soon as possible.
 
 
-Service Accounts
+## Service Accounts
 Service account credentials shall:
 -Be documented
 -Be periodically reviewed
 -Be protected according to organizational standards
 
-Compliance
+## Compliance
 Violations of this policy may result in disciplinary action.
 
 Framework Alignment:
